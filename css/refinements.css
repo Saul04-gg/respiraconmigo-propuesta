@@ -1,0 +1,93 @@
+/* Refinamiento editorial de la propuesta · diciembre 2026 */
+:root { --ink:#282538; --ink-secondary:#59566a; --ink-muted:#686477; --rc-primary:#75538e; --rc-primary-dark:#59396e; --border-subtle:#e9e3ed; --shadow-md:0 12px 35px rgba(49,33,64,.055); }
+.hero-dual {padding:2.4rem 0 3rem;background:#fbf9fc;}
+.hero-editorial-grid {display:grid;grid-template-columns:1.04fr 1fr;gap:3.5rem;align-items:center;margin-bottom:1.8rem;}
+.hero-top-intro {max-width:none;text-align:left;margin:0;}
+.hero-pill-location {padding:0;border:0;border-radius:0;background:transparent;font-size:.875rem;box-shadow:none;margin-bottom:1rem;}
+.hero-pill-dot {display:none;}
+.hero-kicker {display:block;font-size:.75rem;letter-spacing:.13em;color:var(--rc-primary-dark);font-weight:600;margin-bottom:1.1rem;}
+.hero-main-title {font-size:clamp(2.6rem,4.6vw,4.2rem);font-weight:400;line-height:1.1;letter-spacing:-.055em;margin-bottom:1.2rem;}
+.hero-main-title strong {font-weight:500;color:var(--rc-primary);background:none;-webkit-text-fill-color:currentColor;}
+.hero-main-subtitle {font-size:1rem;max-width:480px;margin:0;line-height:1.8;}
+.hero-real-photo {margin:0;position:relative;height:310px;overflow:hidden;border-radius:100px 16px 16px 16px;background:#ece8f0;}
+.hero-real-photo>img {width:100%;height:100%;object-fit:cover;}
+.hero-real-photo:after {content:"";position:absolute;inset:30% 0 0;background:linear-gradient(transparent,rgba(26,22,34,.76));pointer-events:none;}
+.hero-real-photo figcaption {position:absolute;z-index:1;bottom:1.5rem;left:1.8rem;right:1.5rem;color:white;}
+.hero-real-photo figcaption span {font-size:.875rem;opacity:.9;}
+.hero-real-photo figcaption strong {display:block;font-weight:500;font-size:1.35rem;line-height:1.35;margin:.3rem 0 .65rem;}
+.hero-real-photo figcaption a {color:white;text-decoration:underline;text-underline-offset:4px;font-size:.875rem;}
+.dual-portal-grid {gap:1.25rem;}
+.portal-card {padding:1.35rem 1.5rem;border-radius:16px;box-shadow:none;}
+.portal-card:hover {transform:translateY(-2px);box-shadow:var(--shadow-md);}
+.portal-card-clinical {background:#f1ebf5;border:1px solid #e6dcec;}
+.portal-card-medicaer {background:#eaf4f8;border:1px solid #d5e8ef;}
+.portal-brand-row {margin-bottom:.55rem;min-height:34px;}
+.portal-brand-row img.portal-logo-rc {height:35px;}
+.portal-brand-row img.portal-logo-ma {height:30px;}
+.portal-brand-row .badge {font-size:.75rem;}
+.portal-card h2 {font-size:1.25rem;margin-bottom:.5rem;}
+.portal-card p {font-size:.875rem;line-height:1.65;margin-bottom:1rem;}
+.portal-highlights {display:none;}
+.portal-actions {gap:.6rem;}
+.portal-actions .btn {padding:.65rem 1rem;font-size:.875rem;min-height:44px;}
+.btn {border-radius:8px;}
+.btn-primary {background:var(--rc-primary);}
+.section {padding-block:5rem;}
+.section-title {letter-spacing:-.04em;font-weight:500;}
+.eyebrow {letter-spacing:.12em;}
+.method-strip {box-shadow:none;}
+.method-step {text-align:left;}
+.method-num {display:none;}
+.clinical-card,.resource-card,.product-card {box-shadow:none;}
+.product-card {border-radius:14px;}
+.product-card-img {background:#f7f8fa;}
+.product-card-title {letter-spacing:-.025em;}
+.reviews-invitation {max-width:740px;margin:auto;text-align:center;padding:1.5rem;border-block:1px solid var(--border-subtle);}
+.cm-feedback p {margin:.5rem 0 1rem;}
+.cm-feedback .btn {color:white;}
+.has-dropdown:focus-within .dropdown-menu {opacity:1;visibility:visible;transform:translateY(0);pointer-events:auto;}
+:focus-visible {outline:3px solid #a172bd;outline-offset:4px;}
+#app-view:focus {outline:none;}
+[id] {scroll-margin-top:100px;}
+.catalog-count-label {font-variant-numeric:tabular-nums;}
+.modal-backdrop[aria-hidden="true"],.mobile-drawer[aria-hidden="true"] {visibility:hidden;}
+.header-inner {gap:.5rem;}
+.nav-link {padding-inline:.6rem;}
+@media (min-width:1081px) and (max-width:1200px) {.brand-logo img {height:42px;}.nav-link {font-size:.8rem;padding-inline:.4rem;}.header-actions {gap:.4rem;}}
+@media(max-width:860px) {
+ .hero-editorial-grid {gap:1.5rem;grid-template-columns:1fr 1fr;}
+ .hero-main-title {font-size:2.8rem;}
+ .hero-pill-location {font-size:.8rem;}
+ .hero-kicker {font-size:.65rem;}
+ .hero-real-photo {height:320px;border-top-left-radius:70px;}
+ .dual-portal-grid {grid-template-columns:repeat(2,minmax(0,1fr));}
+ .portal-brand-row {align-items:flex-start;flex-direction:column;gap:.5rem;}
+ .portal-actions {align-items:stretch;flex-direction:column;}
+ .section {padding-block:3.5rem;}
+}
+@media(max-width:580px) {
+ .hero-dual {padding-top:1.6rem;}
+ .hero-editorial-grid {grid-template-columns:1fr;gap:1.3rem;}
+ .hero-main-title {font-size:clamp(2.4rem,10vw,3.2rem);}
+ .hero-real-photo {height:230px;border-radius:55px 12px 12px 12px;}
+ .hero-real-photo figcaption strong {font-size:1.2rem;}
+ .hero-kicker {font-size:.7rem;}
+ .dual-portal-grid {grid-template-columns:1fr;}
+ .portal-brand-row {flex-direction:row;align-items:center;}
+ .portal-card {padding:1.2rem;}
+ .portal-brand-row .badge {max-width:48%;white-space:normal;text-align:right;font-size:.7rem;}
+ .portal-actions {flex-direction:row;}
+ .portal-actions .btn {flex:1;}
+ .header-inner {min-height:68px;}
+ .brand-logo img {height:42px;max-width:165px;object-fit:contain;}
+ .header-actions .btn {font-size:.8rem;padding:.6rem .7rem;}
+ .utility-bar {font-size:.8rem;}
+ .section {padding-block:2.7rem;}
+ .contact-card {min-width:0;}
+ .contact-card>div[style*="grid-template-columns:1fr 1fr"] {grid-template-columns:1fr!important;}
+ .cm-actions {flex-direction:column;align-items:stretch;}
+}
+@media(prefers-reduced-motion:reduce) {*,*:before,*:after {scroll-behavior:auto!important;animation:none!important;transition:none!important;}}
+
+.hero-kicker {font-size:.875rem;letter-spacing:.08em;}
+.portal-brand-row .badge {font-size:.875rem;}
