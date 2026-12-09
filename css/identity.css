@@ -343,3 +343,9 @@ h1,h2,h3,h4 {font-weight:500;}
 .footer-social-links a {display:inline-flex;align-items:center;gap:.6rem;min-height:44px;font-size:.9375rem;color:var(--rc-primary-dark);text-decoration:underline;text-underline-offset:5px;}
 .footer-social-links svg {width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;}
 @media(max-width:580px) {.footer-social-links {gap:.4rem 1.4rem;}.footer-social-links>span {flex-basis:100%;}}
+
+/* Ajustes solicitados por Sergio · 9 de diciembre de 2026 */
+.brand-logo img {height:64px;width:auto;max-width:none;}
+.mobile-logo {height:58px;width:auto;max-width:210px;object-fit:contain;}
+@media (min-width:1081px) and (max-width:1200px) {.brand-logo img {height:52px;}}
+@media (max-width:580px) {.brand-logo img {height:50px;max-width:185px;}.header-inner {min-height:78px;}}
