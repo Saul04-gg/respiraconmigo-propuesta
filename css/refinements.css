@@ -1,5 +1,5 @@
 /* Refinamiento editorial de la propuesta · diciembre 2026 */
-:root { --ink:#253932; --ink-secondary:#52665e; --ink-muted:#62756d; --rc-primary:#4f7062; --rc-primary-dark:#59396e; --border-subtle:#dbe5de; --shadow-md:0 12px 35px rgba(49,33,64,.055); }
+:root { --ink:#253932; --ink-secondary:#52665e; --ink-muted:#62756d; --rc-primary:#4f7062; --rc-primary-dark:#365447; --border-subtle:#dbe5de; --shadow-md:0 12px 35px rgba(120, 149, 138,.055); }
 .hero-dual {padding:2.4rem 0 3rem;background:#fbf9fc;}
 .hero-editorial-grid {display:grid;grid-template-columns:1.04fr 1fr;gap:3.5rem;align-items:center;margin-bottom:1.8rem;}
 .hero-top-intro {max-width:none;text-align:left;margin:0;}
@@ -9,9 +9,9 @@
 .hero-main-title {font-size:clamp(2.6rem,4.6vw,4.2rem);font-weight:400;line-height:1.1;letter-spacing:-.055em;margin-bottom:1.2rem;}
 .hero-main-title strong {font-weight:500;color:var(--rc-primary);background:none;-webkit-text-fill-color:currentColor;}
 .hero-main-subtitle {font-size:1rem;max-width:480px;margin:0;line-height:1.8;}
-.hero-real-photo {margin:0;position:relative;height:310px;overflow:hidden;border-radius:100px 16px 16px 16px;background:#ece8f0;}
+.hero-real-photo {margin:0;position:relative;height:310px;overflow:hidden;border-radius:100px 16px 16px 16px;background:#e4ede5;}
 .hero-real-photo>img {width:100%;height:100%;object-fit:cover;}
-.hero-real-photo:after {content:"";position:absolute;inset:30% 0 0;background:linear-gradient(transparent,rgba(26,22,34,.76));pointer-events:none;}
+.hero-real-photo:after {content:"";position:absolute;inset:30% 0 0;background:linear-gradient(transparent,rgba(120, 149, 138,.76));pointer-events:none;}
 .hero-real-photo figcaption {position:absolute;z-index:1;bottom:1.5rem;left:1.8rem;right:1.5rem;color:white;}
 .hero-real-photo figcaption span {font-size:.875rem;opacity:.9;}
 .hero-real-photo figcaption strong {display:block;font-weight:500;font-size:1.35rem;line-height:1.35;margin:.3rem 0 .65rem;}

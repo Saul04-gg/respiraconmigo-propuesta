@@ -131,7 +131,7 @@ button, input, select, textarea {
    Utility Bar & Sticky Header
    ========================================================================== */
 .utility-bar {
-  background: linear-gradient(90deg, #f6f3fc 0%, #f1f7fd 100%);
+  background: linear-gradient(90deg, #f1f5ef 0%, #f1f7fd 100%);
   border-bottom: 1px solid rgba(79, 112, 98, 0.08);
   font-size: 0.8125rem;
   color: var(--ink-secondary);
@@ -548,7 +548,7 @@ button, input, select, textarea {
 }
 
 .section-lavender {
-  background: linear-gradient(180deg, #faf8fe 0%, #f4f0fb 100%);
+  background: linear-gradient(180deg, #f1f5ef 0%, #f1f5ef 100%);
 }
 
 .section-ice {
@@ -597,7 +597,7 @@ button, input, select, textarea {
   position: relative;
   padding: clamp(2.5rem, 5vw, 4.25rem) 0 clamp(3rem, 5vw, 4.75rem);
   background:
-    radial-gradient(circle at 12% 18%, rgba(186, 170, 245, 0.30) 0%, transparent 45%),
+    radial-gradient(circle at 12% 18%, rgba(120, 149, 138, 0.30) 0%, transparent 45%),
     radial-gradient(circle at 88% 20%, rgba(164, 218, 247, 0.34) 0%, transparent 48%),
     linear-gradient(180deg, #f9faff 0%, #ffffff 100%);
   overflow: hidden;
@@ -682,7 +682,7 @@ button, input, select, textarea {
 .portal-card-clinical {
   border: 1.5px solid rgba(79, 112, 98, 0.18);
   background:
-    radial-gradient(circle at top right, rgba(229, 218, 250, 0.55), transparent 55%),
+    radial-gradient(circle at top right, rgba(120, 149, 138, 0.55), transparent 55%),
     #ffffff;
 }
 
@@ -1457,7 +1457,7 @@ button, input, select, textarea {
   padding: 0 1.4rem 1.2rem;
   font-size: 0.95rem;
   color: var(--ink-secondary);
-  border-top: 1px solid #f4f1fa;
+  border-top: 1px solid #f1f5ef;
 }
 
 .faq-item.open .faq-panel {
@@ -1465,7 +1465,7 @@ button, input, select, textarea {
 }
 
 .closing-cta-box {
-  background: linear-gradient(135deg, #f3ecfc 0%, #eaf5fc 100%);
+  background: linear-gradient(135deg, #f1f5ef 0%, #eaf5fc 100%);
   border: 1px solid rgba(79, 112, 98, 0.16);
   border-radius: var(--radius-xl);
   padding: clamp(2.2rem, 5vw, 3.6rem);
@@ -1498,8 +1498,8 @@ button, input, select, textarea {
 .page-hero {
   padding: clamp(2.5rem, 4.5vw, 3.8rem) 0;
   background:
-    radial-gradient(circle at 85% 20%, rgba(186, 170, 245, 0.25), transparent 50%),
-    linear-gradient(180deg, #f7f4fc 0%, #ffffff 100%);
+    radial-gradient(circle at 85% 20%, rgba(120, 149, 138, 0.25), transparent 50%),
+    linear-gradient(180deg, #f1f5ef 0%, #ffffff 100%);
   border-bottom: 1px solid rgba(79, 112, 98, 0.08);
 }
 
@@ -1824,7 +1824,7 @@ button, input, select, textarea {
    Footer & Floating WhatsApp
    ========================================================================== */
 .site-footer {
-  background: linear-gradient(180deg, #f8f7fc 0%, #f1f5fb 100%);
+  background: linear-gradient(180deg, #f1f5ef 0%, #f1f5fb 100%);
   border-top: 1px solid var(--border-subtle);
   padding: 3.5rem 0 5.25rem;
   color: var(--ink-secondary);

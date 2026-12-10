@@ -353,3 +353,9 @@ h1,h2,h3,h4 {font-weight:500;}
 
 /* Paleta salvia y petróleo: salvia para superficies; verde profundo para texto accesible. */
 :root {--rc-sage:#78958a;--rc-lavender-tint:#e4ede5;--rc-periwinkle:#78958a;--border-medicaer:#c7dce2;--shadow-xs:0 2px 8px rgba(37,57,50,.04);--shadow-sm:0 6px 20px rgba(37,57,50,.06);}
+
+/* Corregir la altura intrínseca de la fotografía y mantener la marca visible. */
+.profile-portrait {min-width:0;}
+.profile-portrait img {height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center;}
+.brand-logo {background:#fff;}
+.brand-logo img,.mobile-logo {opacity:1;visibility:visible;filter:none;}
