@@ -6,23 +6,23 @@
 :root {
   /* Superficies claras */
   --bg-page: #ffffff;
-  --bg-soft-lavender: #f7f5fc;
+  --bg-soft-lavender: #eff4f0;
   --bg-soft-ice: #f3f8fd;
   --bg-soft-mist: #f8faff;
   --surface-card: #ffffff;
 
   /* Identidad Respira Conmigo (Clínica) */
-  --rc-primary: #714abf;
-  --rc-primary-dark: #58359d;
-  --rc-mauve: #8f5f94;
-  --rc-periwinkle: #7482ff;
-  --rc-lavender-tint: #ede6f9;
-  --rc-lavender-soft: #f5f1fc;
+  --rc-primary: #4f7062;
+  --rc-primary-dark: #365447;
+  --rc-mauve: #78958a;
+  --rc-periwinkle: #78958a;
+  --rc-lavender-tint: #e4ede5;
+  --rc-lavender-soft: #eff4f0;
 
   /* Identidad MedicAer (Sueño, CPAP y Dispositivos) */
-  --ma-primary: #0084b4;
-  --ma-primary-dark: #00678e;
-  --ma-indigo: #5263ea;
+  --ma-primary: #286477;
+  --ma-primary-dark: #1f4f60;
+  --ma-indigo: #286477;
   --ma-sky-tint: #e4f3fb;
   --ma-sky-soft: #f0f8fd;
 
@@ -30,13 +30,13 @@
   --ink: #1e2338;
   --ink-secondary: #4a526d;
   --ink-muted: #6c7490;
-  --border-subtle: rgba(113, 74, 191, 0.12);
-  --border-medicaer: rgba(0, 132, 180, 0.16);
+  --border-subtle: rgba(79, 112, 98, 0.12);
+  --border-medicaer: rgba(40, 100, 119, 0.16);
 
   /* Sombras suaves y aéreas */
   --shadow-xs: 0 2px 8px rgba(30, 35, 56, 0.04);
-  --shadow-sm: 0 6px 20px rgba(88, 53, 157, 0.06);
-  --shadow-md: 0 14px 36px rgba(88, 53, 157, 0.09);
+  --shadow-sm: 0 6px 20px rgba(54, 84, 71, 0.06);
+  --shadow-md: 0 14px 36px rgba(54, 84, 71, 0.09);
   --shadow-lg: 0 24px 56px rgba(30, 35, 56, 0.12);
 
   /* Radios y espaciado */
@@ -132,7 +132,7 @@ button, input, select, textarea {
    ========================================================================== */
 .utility-bar {
   background: linear-gradient(90deg, #f6f3fc 0%, #f1f7fd 100%);
-  border-bottom: 1px solid rgba(113, 74, 191, 0.08);
+  border-bottom: 1px solid rgba(79, 112, 98, 0.08);
   font-size: 0.8125rem;
   color: var(--ink-secondary);
 }
@@ -195,7 +195,7 @@ button, input, select, textarea {
   height: 24px;
   border-radius: 50%;
   color: var(--rc-primary);
-  background: rgba(113, 74, 191, 0.08);
+  background: rgba(79, 112, 98, 0.08);
 }
 
 .utility-socials a:hover {
@@ -218,7 +218,7 @@ button, input, select, textarea {
   background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border-bottom: 1px solid rgba(113, 74, 191, 0.09);
+  border-bottom: 1px solid rgba(79, 112, 98, 0.09);
   transition: box-shadow var(--transition), background var(--transition);
 }
 
@@ -459,31 +459,31 @@ button, input, select, textarea {
 .btn-primary {
   background: linear-gradient(135deg, var(--rc-primary) 0%, var(--rc-periwinkle) 100%);
   color: #ffffff;
-  box-shadow: 0 8px 22px rgba(113, 74, 191, 0.24);
+  box-shadow: 0 8px 22px rgba(79, 112, 98, 0.24);
 }
 
 .btn-primary:hover {
   color: #ffffff;
   transform: translateY(-1px);
-  box-shadow: 0 12px 26px rgba(113, 74, 191, 0.32);
+  box-shadow: 0 12px 26px rgba(79, 112, 98, 0.32);
 }
 
 .btn-medicaer {
   background: linear-gradient(135deg, var(--ma-primary) 0%, var(--ma-indigo) 100%);
   color: #ffffff;
-  box-shadow: 0 8px 22px rgba(0, 132, 180, 0.22);
+  box-shadow: 0 8px 22px rgba(40, 100, 119, 0.22);
 }
 
 .btn-medicaer:hover {
   color: #ffffff;
   transform: translateY(-1px);
-  box-shadow: 0 12px 26px rgba(0, 132, 180, 0.30);
+  box-shadow: 0 12px 26px rgba(40, 100, 119, 0.30);
 }
 
 .btn-outline-primary {
   background: #ffffff;
   color: var(--rc-primary);
-  border-color: rgba(113, 74, 191, 0.28);
+  border-color: rgba(79, 112, 98, 0.28);
 }
 
 .btn-outline-primary:hover {
@@ -494,7 +494,7 @@ button, input, select, textarea {
 .btn-outline-medicaer {
   background: #ffffff;
   color: var(--ma-primary-dark);
-  border-color: rgba(0, 132, 180, 0.3);
+  border-color: rgba(40, 100, 119, 0.3);
 }
 
 .btn-outline-medicaer:hover {
@@ -680,14 +680,14 @@ button, input, select, textarea {
 }
 
 .portal-card-clinical {
-  border: 1.5px solid rgba(113, 74, 191, 0.18);
+  border: 1.5px solid rgba(79, 112, 98, 0.18);
   background:
     radial-gradient(circle at top right, rgba(229, 218, 250, 0.55), transparent 55%),
     #ffffff;
 }
 
 .portal-card-medicaer {
-  border: 1.5px solid rgba(0, 132, 180, 0.18);
+  border: 1.5px solid rgba(40, 100, 119, 0.18);
   background:
     radial-gradient(circle at top right, rgba(214, 240, 253, 0.65), transparent 55%),
     #ffffff;
@@ -773,7 +773,7 @@ button, input, select, textarea {
 
 .method-step:hover {
   transform: translateY(-3px);
-  border-color: rgba(113, 74, 191, 0.35);
+  border-color: rgba(79, 112, 98, 0.35);
 }
 
 .method-num {
@@ -1151,7 +1151,7 @@ button, input, select, textarea {
 
 .product-card {
   background: #ffffff;
-  border: 1px solid rgba(0, 132, 180, 0.14);
+  border: 1px solid rgba(40, 100, 119, 0.14);
   border-radius: var(--radius-md);
   overflow: hidden;
   display: flex;
@@ -1163,7 +1163,7 @@ button, input, select, textarea {
 .product-card:hover {
   transform: translateY(-4px);
   box-shadow: var(--shadow-md);
-  border-color: rgba(0, 132, 180, 0.38);
+  border-color: rgba(40, 100, 119, 0.38);
 }
 
 .product-card-img {
@@ -1210,7 +1210,7 @@ button, input, select, textarea {
   font-weight: 700;
   padding: 0.22rem 0.6rem;
   border-radius: var(--radius-pill);
-  border: 1px solid rgba(0, 132, 180, 0.14);
+  border: 1px solid rgba(40, 100, 119, 0.14);
 }
 
 .product-card-body {
@@ -1466,7 +1466,7 @@ button, input, select, textarea {
 
 .closing-cta-box {
   background: linear-gradient(135deg, #f3ecfc 0%, #eaf5fc 100%);
-  border: 1px solid rgba(113, 74, 191, 0.16);
+  border: 1px solid rgba(79, 112, 98, 0.16);
   border-radius: var(--radius-xl);
   padding: clamp(2.2rem, 5vw, 3.6rem);
   text-align: center;
@@ -1500,14 +1500,14 @@ button, input, select, textarea {
   background:
     radial-gradient(circle at 85% 20%, rgba(186, 170, 245, 0.25), transparent 50%),
     linear-gradient(180deg, #f7f4fc 0%, #ffffff 100%);
-  border-bottom: 1px solid rgba(113, 74, 191, 0.08);
+  border-bottom: 1px solid rgba(79, 112, 98, 0.08);
 }
 
 .page-hero-medicaer {
   background:
     radial-gradient(circle at 85% 20%, rgba(154, 214, 245, 0.30), transparent 50%),
     linear-gradient(180deg, #f0f8fd 0%, #ffffff 100%);
-  border-bottom-color: rgba(0, 132, 180, 0.10);
+  border-bottom-color: rgba(40, 100, 119, 0.10);
 }
 
 .breadcrumb {
@@ -1838,7 +1838,7 @@ button, input, select, textarea {
   gap: 1.25rem;
   padding-bottom: 2rem;
   margin-bottom: 2.25rem;
-  border-bottom: 1px solid rgba(113, 74, 191, 0.12);
+  border-bottom: 1px solid rgba(79, 112, 98, 0.12);
 }
 
 .footer-brand-pair {

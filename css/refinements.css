@@ -1,5 +1,5 @@
 /* Refinamiento editorial de la propuesta · diciembre 2026 */
-:root { --ink:#282538; --ink-secondary:#59566a; --ink-muted:#686477; --rc-primary:#75538e; --rc-primary-dark:#59396e; --border-subtle:#e9e3ed; --shadow-md:0 12px 35px rgba(49,33,64,.055); }
+:root { --ink:#253932; --ink-secondary:#52665e; --ink-muted:#62756d; --rc-primary:#4f7062; --rc-primary-dark:#59396e; --border-subtle:#dbe5de; --shadow-md:0 12px 35px rgba(49,33,64,.055); }
 .hero-dual {padding:2.4rem 0 3rem;background:#fbf9fc;}
 .hero-editorial-grid {display:grid;grid-template-columns:1.04fr 1fr;gap:3.5rem;align-items:center;margin-bottom:1.8rem;}
 .hero-top-intro {max-width:none;text-align:left;margin:0;}
@@ -19,7 +19,7 @@
 .dual-portal-grid {gap:1.25rem;}
 .portal-card {padding:1.35rem 1.5rem;border-radius:16px;box-shadow:none;}
 .portal-card:hover {transform:translateY(-2px);box-shadow:var(--shadow-md);}
-.portal-card-clinical {background:#f1ebf5;border:1px solid #e6dcec;}
+.portal-card-clinical {background:#e9f0e9;border:1px solid #dbe5de;}
 .portal-card-medicaer {background:#eaf4f8;border:1px solid #d5e8ef;}
 .portal-brand-row {margin-bottom:.55rem;min-height:34px;}
 .portal-brand-row img.portal-logo-rc {height:35px;}
@@ -46,7 +46,7 @@
 .cm-feedback p {margin:.5rem 0 1rem;}
 .cm-feedback .btn {color:white;}
 .has-dropdown:focus-within .dropdown-menu {opacity:1;visibility:visible;transform:translateY(0);pointer-events:auto;}
-:focus-visible {outline:3px solid #a172bd;outline-offset:4px;}
+:focus-visible {outline:3px solid #4f7062;outline-offset:4px;}
 #app-view:focus {outline:none;}
 [id] {scroll-margin-top:100px;}
 .catalog-count-label {font-variant-numeric:tabular-nums;}
